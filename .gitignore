@@ -1,0 +1,278 @@
+<VSCode.Cell language="text">
+# .gitignore for ML/Data Science Project
+
+# ====================
+# Python
+# ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ====================
+# Virtual Environments
+# ====================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+conda-env/
+.conda/
+
+# ====================
+# Jupyter Notebooks
+# ====================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ====================
+# Data Files
+# ====================
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.xls
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep sample/example data
+!sample_data/
+!example_data/
+!data/sample_*
+!data/example_*
+
+# ====================
+# Model Files
+# ====================
+models/
+*.model
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pb
+*.pth
+*.pt
+*.onnx
+checkpoints/
+saved_models/
+model_weights/
+
+# ====================
+# Logs and Results
+# ====================
+logs/
+*.log
+results/
+outputs/
+artifacts/
+mlruns/
+runs/
+tensorboard_logs/
+wandb/
+.neptune/
+
+# ====================
+# Analysis Results
+# ====================
+analysis_results/
+evaluation_results/
+plots/
+figures/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Keep important plots
+!README_images/
+!docs/images/
+
+# ====================
+# Cache and Temp Files
+# ====================
+.cache/
+*.tmp
+*.temp
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ====================
+# OS Generated Files
+# ====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ====================
+# IDEs and Editors
+# ====================
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# ====================
+# Configuration Files
+# ====================
+config.yaml
+config.json
+.env.local
+.env.development
+.env.test
+.env.production
+secrets.yaml
+credentials.json
+api_keys.txt
+
+# Keep example configs
+!config.example.yaml
+!config.template.json
+
+# ====================
+# DVC (Data Version Control)
+# ====================
+/dvc.lock
+.dvc/cache/
+.dvc/tmp/
+.dvc/state
+.dvc/updater
+.dvc/updater.lock
+
+# ====================
+# MLflow
+# ====================
+mlruns/
+mlartifacts/
+
+# ====================
+# Weights & Biases
+# ====================
+wandb/
+
+# ====================
+# Docker
+# ====================
+Dockerfile.dev
+docker-compose.dev.yml
+.dockerignore
+
+# ====================
+# Database
+# ====================
+*.db
+*.sqlite
+*.sqlite3
+database.db
+
+# ====================
+# Compressed Files
+# ====================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ====================
+# Large Files (Git LFS should handle these)
+# ====================
+*.bin
+*.dat
+*.npy
+*.npz
+
+# ====================
+# Custom Project Specific
+# ====================
+# Add your custom ignores here
+raw_data/
+processed_data/
+external_data/
+interim/
+final/
+references/
+reports/
+
+# Keep project structure
+!data/.gitkeep
+!models/.gitkeep
+!results/.gitkeep
+!logs/.gitkeep
+
+# ====================
+# Security
+# ====================
+*.pem
+*.key
+*.cert
+*.crt
+.aws/
+.azure/
+.gcp/
+
+# ====================
+# Backup Files
+# ====================
+*.backup
+*.old
+*.orig
+*_backup
+*_old
+</VSCode.Cell>
